@@ -18,4 +18,4 @@ Here are some ideas to get you started:
 
 
 
-<img align="right" alt="GIF" src="b41343c24896c2568ffd07e7fbcc8d1f.gif" widht="400" />
+<img align="center" alt="GIF" src="b41343c24896c2568ffd07e7fbcc8d1f.gif" widht="600" />

@@ -19,5 +19,6 @@ Here are some ideas to get you started:
 
 <img align="center" alt="GIF" src="1ebd8561b9281a3314ca40eaad5633dd.gif" widht="1000" />
 
+<img align="center" alt="GIF" src="" widht="1000" />
 
 <img align="center" alt="GIF" src="b41343c24896c2568ffd07e7fbcc8d1f.gif" widht="1000" />

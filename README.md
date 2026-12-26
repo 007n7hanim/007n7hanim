@@ -1,4 +1,4 @@
-## Hi there 👋
+## ..
 
 <!--
 **007n7hanim/007n7hanim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -17,5 +17,5 @@ Here are some ideas to get you started:
 
 
 
-(./b41343c24896c2568ffd07e7fbcc8d1f.gif)
+
 <img align="right" alt="GIF" src="b41343c24896c2568ffd07e7fbcc8d1f.gif" widht="400" />
